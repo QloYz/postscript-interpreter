@@ -1,0 +1,96 @@
+%!
+% Step 1: Background
+0.0 0.0 0.0 setrgbcolor % Set background to black
+newpath
+0 0 moveto
+0 512 lineto
+512 512 lineto
+512 0 lineto
+closepath
+fill
+
+% Step 2: Face (Thinner)
+1.0 0.8 0.6 setrgbcolor % Skin tone
+newpath
+256 256 80 0 360 arc % Thinner circle for the face
+fill
+
+% Step 3: Hat (Lowered)
+1.0 0.0 0.0 setrgbcolor % Red
+newpath
+206 316 moveto % Bottom-left of the triangle
+306 316 lineto % Bottom-right of the triangle
+256 406 lineto % Top of the triangle
+closepath
+fill
+
+% Step 4: Hat Fluff (Adjusted for Lower Hat)
+1.0 1.0 1.0 setrgbcolor % White
+newpath
+256 406 20 0 360 arc % Fluffy ball at the very top of the hat
+fill
+
+% Step 5: Eyes
+1.0 1.0 1.0 setrgbcolor % White for contrast
+newpath
+236 276 10 0 360 arc % Left eye
+fill
+newpath
+276 276 10 0 360 arc % Right eye
+fill
+
+% Pupils
+0.0 0.0 0.0 setrgbcolor % Black
+newpath
+236 276 5 0 360 arc % Left pupil
+fill
+newpath
+276 276 5 0 360 arc % Right pupil
+fill
+
+% Step 6: Eyebrows (White)
+1.0 1.0 1.0 setrgbcolor % White for eyebrows
+newpath
+226 286 moveto % Start of the left eyebrow
+236 290 lineto
+246 286 lineto
+stroke
+newpath
+266 286 moveto % Start of the right eyebrow
+276 290 lineto
+286 286 lineto
+stroke
+
+% Step 7: Nose
+1.0 0.6 0.4 setrgbcolor % Orange-brown
+newpath
+256 256 10 0 360 arc % Circle for the nose
+fill
+
+% Step 8: Mustache (Higher)
+1.0 1.0 1.0 setrgbcolor % White
+newpath
+226 246 moveto % Start of the left mustache (higher position)
+236 236 246 236 256 246 curveto % Curve for the left mustache
+stroke
+newpath
+256 246 moveto % Start of the right mustache (higher position)
+266 236 276 236 286 246 curveto % Curve for the right mustache
+stroke
+
+% Step 9: Beard (Adjusted Slightly Lower Again)
+1.0 1.0 1.0 setrgbcolor % White
+newpath
+196 205 moveto % Left connection to the face (slightly lower)
+206 185 236 165 256 185 curveto % Left rounded curve of the beard
+276 165 306 185 316 205 curveto % Right rounded curve of the beard
+336 205 lineto % Right side of the beard
+336 225 lineto
+176 225 lineto
+176 205 lineto % Close connection to the face
+closepath
+fill
+
+
+
+
